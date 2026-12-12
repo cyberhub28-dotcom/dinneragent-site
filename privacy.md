@@ -54,14 +54,14 @@ Each person in a shared kitchen decides for their own profile. If someone says n
 
 Grok, by xAI, receives your voice and the same kitchen notes during a call with Chef, and the words of recipe steps read aloud in Chef’s voice.
 
-Names from profiles are swapped for labels like “Person A” before anything is sent, including in what you type. Your voice on calls is sent as you say it, and names that aren’t in a profile are sent as written. Neither company receives your household ID or your Apple ID.
+Names from profiles are swapped for labels like “Person A” before anything is sent, including in what you type. Names that aren’t in a profile are sent as written. On a Chef call, what you say, including any names, goes to xAI as spoken. Neither company receives your household ID or your Apple ID.
 
 Neither company uses any of it to train AI. Anthropic usually deletes what it receives within 30 days, and keeps it longer only if it’s flagged for misuse or the law requires it. xAI uses it only to answer, then deletes it.
 
 Chef’s answers, recipes and voice are made by AI, and the app labels them that way. Turn Chef off in Settings at any time. Everything else keeps working, and steps are then read aloud by your iPhone’s built-in voice, on your phone.
 
 ## Read-aloud and barcodes
-When a step is read aloud in Chef’s voice, the audio made from that step’s words is kept on our server for up to a year, so the same step doesn’t have to be made again. That includes steps from recipes you added. It holds only the step’s words turned into speech: never your voice, your name or who asked.
+When a step is read aloud in Chef’s voice, the audio made from that step’s words is kept on our server for up to a year, so the same step doesn’t have to be made again. That includes steps from recipes you added. That includes any names written in those steps. It never holds your voice. Each clip is filed under a code made from your household ID, so only your household can play it. If others still share your kitchen, the clips stay with the kitchen. Delete account doesn’t remove them right away: once your household is deleted, no one can play them, we can’t match them to you, and they’re deleted automatically within a year.
 
 When you scan a barcode, the barcode number is looked up in Open Food Facts, a free public food database, to find the product’s name. Your iPhone asks Open Food Facts directly, so, like any website, it sees your internet (IP) address. Nothing else about you is sent.
 
@@ -84,7 +84,7 @@ We don’t sell or share your personal information (including “sharing” for 
 | Apple purchase ID and refund records | Our server | Kept after deletion, unlinked from your household, so a purchase can’t be reused |
 | Request counts by IP address | Our server | About 10 minutes |
 | Technical logs (which feature was used, whether it worked, and the first few characters of your household ID) | Our server host | Up to 7 days, then deleted automatically |
-| Read-aloud audio of recipe steps | Our server | Up to 1 year |
+| Read-aloud audio of recipe steps | Our server | Up to 1 year, also after you delete your account (they can’t be played or matched to you then) |
 | Copies of deleted server records in backups | Our server host | Up to 30 days |
 | Receipts, screenshots, imported pages | Pass through only | Not stored by us |
 | Support emails | Our email (Gmail) | As long as needed to help you, or until you ask us to delete them |
