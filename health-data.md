@@ -21,7 +21,7 @@ Before the first allergy or diet is saved on your iPhone, the app asks for your 
 On your iPhone. If you turn on Share your kitchen, it's also kept in your iCloud account and shared, through Apple, with the people you invite. Our server doesn't store it, except a Chef answer you choose to report (kept up to 1 year), or the kitchen notes Chef uses during a call, which are deleted when the call ends. Before a report is sent, names, allergies and diets from your profiles are swapped for labels like "Person A", "[allergy]" and "[diet]".
 
 ## Who receives it
-Only when Chef is on: Anthropic (Claude), and xAI (Grok) on calls and steps read aloud, so Chef can answer you. Names from profiles are swapped for labels like "Person A" first. Neither company uses it to train AI. We don't sell it, and we don't share it with anyone else. Cloudflare, our server host, carries Chef's requests between your iPhone and these companies and doesn't keep what's in them.
+Only when Chef is on: Anthropic (Claude), and xAI (Grok) on calls and steps read aloud, so Chef can answer you. Names from profiles are swapped for labels like "Person A" first. On a Chef call, what you say, including any names, goes to xAI as spoken. Neither company uses it to train AI. We don't sell it, and we don't share it with anyone else. Cloudflare, our server host, carries Chef's requests between your iPhone and these companies and doesn't keep what's in them.
 
 Each person in a shared kitchen decides for their own profile. If someone says no, no phone in the kitchen sends their allergies or diet to Anthropic or xAI.
 
